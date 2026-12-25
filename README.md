@@ -1,4 +1,4 @@
-# Coursera Projects
+# Coursera Agentic AI and RAG Projects
 
 A collection of hands-on Coursera projects exploring generative AI, agentic AI, semantic search, and retrieval-augmented generation (RAG).
 
