@@ -166,7 +166,11 @@ def perform_similarity_search(
                 'cuisine_type': metadata['cuisine_type'],
                 'food_calories_per_serving': metadata['calories'],
                 'similarity_score': 1 - distance,
-                'distance': distance
+                'distance': distance,
+                'food_ingredients': metadata.get('ingredients', ''),
+                'food_health_benefits': metadata.get('health_benefits', ''),
+                'cooking_method': metadata.get('cooking_method', ''),
+                'taste_profile': metadata.get('taste_profile', '')
             })
 
         return formatted_results
@@ -222,7 +226,11 @@ def perform_filtered_similarity_search(
                 'cuisine_type': metadata['cuisine_type'],
                 'food_calories_per_serving': metadata['calories'],
                 'similarity_score': 1 - distance,
-                'distance': distance
+                'distance': distance,
+                'food_ingredients': metadata.get('ingredients', ''),
+                'food_health_benefits': metadata.get('health_benefits', ''),
+                'cooking_method': metadata.get('cooking_method', ''),
+                'taste_profile': metadata.get('taste_profile', '')
             })
 
         return formatted_results
